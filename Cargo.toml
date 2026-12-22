@@ -252,3 +252,7 @@ required-features = [ "testing" ]
 [[example]]
 name = "easy_api"
 required-features = [ "testing" ]
+
+[patch.crates-io]
+# Keep standalone builds on the same Cairo PIE format and ZIP backport as Madara.
+cairo-vm = { git = "https://github.com/madara-alliance/cairo-vm", tag = "madara-0.14.3-1" }
