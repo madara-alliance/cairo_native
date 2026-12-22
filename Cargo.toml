@@ -254,5 +254,25 @@ name = "easy_api"
 required-features = [ "testing" ]
 
 [patch.crates-io]
+# Resolve the compiler, VM and native runner against the same Alliance Cairo sources.
+cairo-lang-compiler = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-defs = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-filesystem = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-lowering = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-primitive-token = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-primitive.1.0.0" }
+cairo-lang-runner = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-semantic = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra-ap-change = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra-gas = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra-generator = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra-to-casm = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-sierra-type-size = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-starknet = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-starknet-classes = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-test-plugin = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-test-runner = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+cairo-lang-utils = { git = "https://github.com/madara-alliance/cairo", tag = "madara-0.14.3-1-compiler.2.19.6" }
+
 # Keep standalone builds on the same Cairo PIE format and ZIP backport as Madara.
 cairo-vm = { git = "https://github.com/madara-alliance/cairo-vm", tag = "madara-0.14.3-1" }
